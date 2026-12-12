@@ -1,0 +1,39 @@
+<!-- CORINTIOS - Módulo empleados: formulario de creación de empleado. -->
+
+<section class="modulo">
+  <h3>👤 Empleados</h3>
+
+  <form id="formEmpleado" class="formulario">
+    <div class="campo">
+      <label for="empNombre">Nombre completo *</label>
+      <input type="text" id="empNombre" required maxlength="80">
+    </div>
+
+    <div class="campo">
+      <label for="empDocumento">Documento / ID *</label>
+      <input type="text" id="empDocumento" required maxlength="30">
+    </div>
+
+    <div class="campo">
+      <label for="empCargo">Cargo</label>
+      <input type="text" id="empCargo" maxlength="60">
+    </div>
+
+    <div class="campo">
+      <label for="empSalarioHora">Salario por hora (opcional)</label>
+      <input type="number" id="empSalarioHora" min="0" step="0.01" placeholder="0.00">
+    </div>
+
+    <div class="acciones">
+      <button type="submit" class="btn-primario">Guardar empleado</button>
+      <button type="button" class="btn-secundario" id="btnLimpiarEmpleado">Limpiar</button>
+    </div>
+
+    <div class="mensaje" id="mensajeEmpleado"></div>
+  </form>
+
+  <h4>Listado de empleados</h4>
+  <div id="listaEmpleados" class="tabla-contenedor">
+    <p class="vacio">Aún no hay empleados registrados.</p>
+  </div>
+</section>

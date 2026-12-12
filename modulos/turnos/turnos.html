@@ -1,0 +1,48 @@
+<!-- CORINTIOS - Módulo turnos: registro con cálculo automático de horas. -->
+
+<section class="modulo">
+  <h3>🕒 Registro de turnos</h3>
+
+  <form id="formTurno" class="formulario">
+    <div class="campo">
+      <label for="turnoEmpleado">Empleado *</label>
+      <select id="turnoEmpleado" required>
+        <option value="">— Selecciona un empleado —</option>
+      </select>
+    </div>
+
+    <div class="campo">
+      <label for="turnoFecha">Fecha del turno *</label>
+      <input type="date" id="turnoFecha" required>
+    </div>
+
+    <div class="fila-doble">
+      <div class="campo">
+        <label for="turnoHoraInicio">Hora de inicio *</label>
+        <input type="time" id="turnoHoraInicio" required>
+      </div>
+      <div class="campo">
+        <label for="turnoHoraFin">Hora final *</label>
+        <input type="time" id="turnoHoraFin" required>
+      </div>
+    </div>
+
+    <div class="campo">
+      <label>Horas del turno (calculadas automáticamente)</label>
+      <div class="horas-calculadas" id="turnoHorasCalculadas">—</div>
+      <small id="turnoNotaMedianoche" class="nota-medianoche"></small>
+    </div>
+
+    <div class="acciones">
+      <button type="submit" class="btn-primario">Guardar turno</button>
+      <button type="button" class="btn-secundario" id="btnLimpiarTurno">Limpiar</button>
+    </div>
+
+    <div class="mensaje" id="mensajeTurno"></div>
+  </form>
+
+  <h4>Turnos registrados</h4>
+  <div id="listaTurnos" class="tabla-contenedor">
+    <p class="vacio">Aún no hay turnos registrados.</p>
+  </div>
+</section>

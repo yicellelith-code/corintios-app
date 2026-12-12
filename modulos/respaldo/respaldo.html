@@ -1,0 +1,77 @@
+<!-- CORINTIOS - Módulo respaldo: descargar e importar la base de datos local. -->
+
+<section class="modulo">
+  <h3>💾 Respaldo de datos</h3>
+
+  <p class="texto-ayuda">
+    Toda la información de CORINTIOS vive en este navegador (localStorage).
+    Descarga un respaldo para guardarlo o moverlo a otro equipo. Al cargarlo
+    podrás continuar con la misma base de prueba.
+  </p>
+
+  <!-- Descargar -->
+  <div class="tarjeta-respaldo">
+    <h4>⬇️ Descargar respaldo</h4>
+    <p class="texto-ayuda">Genera un archivo <code>.json</code> con fecha en el nombre.</p>
+    <div id="resumenRespaldo" class="resumen-respaldo"></div>
+    <div class="acciones">
+      <button type="button" class="btn-primario" id="btnDescargar">Descargar respaldo</button>
+    </div>
+    <div class="mensaje" id="mensajeDescarga"></div>
+  </div>
+
+  <!-- Cargar -->
+  <div class="tarjeta-respaldo">
+    <h4>⬆️ Cargar respaldo</h4>
+    <p class="texto-ayuda">
+      Selecciona un archivo generado por CORINTIOS. Se validará antes de importar.
+    </p>
+
+    <div class="campo">
+      <label for="archivoRespaldo">Archivo de respaldo (.json)</label>
+      <input type="file" id="archivoRespaldo" accept=".json,application/json">
+    </div>
+
+    <div id="infoArchivo" class="info-archivo"></div>
+
+    <!-- Opciones visibles desde el inicio, pero deshabilitadas hasta validar -->
+    <fieldset id="opcionesImportar" class="opciones-importar" disabled>
+      <legend>Modo de importación</legend>
+
+      <label class="opcion-radio">
+        <input type="radio" name="modoImportar" value="reemplazar" checked>
+        <span>
+          <strong>Reemplazar</strong><br>
+          <small>Borra los datos actuales y deja solo los del archivo.</small>
+        </span>
+      </label>
+      <label class="opcion-radio">
+        <input type="radio" name="modoImportar" value="combinar">
+        <span>
+          <strong>Combinar</strong><br>
+          <small>Añade los registros que no existan, sin duplicar por ID.</small>
+        </span>
+      </label>
+
+      <div class="acciones">
+        <button type="button" class="btn-primario" id="btnImportar" disabled>Importar respaldo</button>
+        <button type="button" class="btn-secundario" id="btnCancelarImportar" disabled>Cancelar</button>
+      </div>
+    </fieldset>
+
+    <div class="mensaje" id="mensajeImportar"></div>
+  </div>
+
+  <!-- Zona de peligro -->
+  <div class="tarjeta-peligro">
+    <h4>⚠️ Zona de peligro</h4>
+    <p class="texto-ayuda">
+      Elimina todos los datos de CORINTIOS en este navegador. No se puede deshacer.
+      Descarga un respaldo primero si no estás seguro/a.
+    </p>
+    <div class="acciones">
+      <button type="button" class="btn-peligro" id="btnBorrarTodo">Borrar todos los datos</button>
+    </div>
+    <div class="mensaje" id="mensajeBorrar"></div>
+  </div>
+</section>

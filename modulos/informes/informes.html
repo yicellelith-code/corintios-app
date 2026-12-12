@@ -1,0 +1,81 @@
+<!-- CORINTIOS - Módulo informes: reporte por rango o mensual general. -->
+
+<section class="modulo">
+  <h3>📊 Informes</h3>
+
+  <!-- Pestañas -->
+  <div class="tabs">
+    <button type="button" class="tab activo" data-tab="rango">Por rango de fechas</button>
+    <button type="button" class="tab" data-tab="mensual">Mensual general</button>
+  </div>
+
+  <!-- Panel: rango de fechas -->
+  <div class="panel-tab activo" id="panelRango">
+    <form id="formInformeRango" class="formulario">
+      <div class="campo">
+        <label for="infEmpleado">Empleado</label>
+        <select id="infEmpleado">
+          <option value="">— Todos los empleados —</option>
+        </select>
+      </div>
+
+      <div class="fila-doble">
+        <div class="campo">
+          <label for="infFechaInicio">Fecha inicio *</label>
+          <input type="date" id="infFechaInicio" required>
+        </div>
+        <div class="campo">
+          <label for="infFechaFin">Fecha fin *</label>
+          <input type="date" id="infFechaFin" required>
+        </div>
+      </div>
+
+      <div class="acciones">
+        <button type="submit" class="btn-primario">Generar informe</button>
+        <button type="button" class="btn-secundario" id="btnLimpiarRango">Limpiar</button>
+      </div>
+
+      <div class="mensaje" id="mensajeRango"></div>
+    </form>
+
+    <div id="resultadoRango"></div>
+  </div>
+
+  <!-- Panel: mensual general -->
+  <div class="panel-tab" id="panelMensual">
+    <form id="formInformeMensual" class="formulario">
+      <div class="fila-doble">
+        <div class="campo">
+          <label for="infMes">Mes *</label>
+          <select id="infMes" required>
+            <option value="1">Enero</option>
+            <option value="2">Febrero</option>
+            <option value="3">Marzo</option>
+            <option value="4">Abril</option>
+            <option value="5">Mayo</option>
+            <option value="6">Junio</option>
+            <option value="7">Julio</option>
+            <option value="8">Agosto</option>
+            <option value="9">Septiembre</option>
+            <option value="10">Octubre</option>
+            <option value="11">Noviembre</option>
+            <option value="12">Diciembre</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="infAnio">Año *</label>
+          <input type="number" id="infAnio" min="2020" max="2100" required>
+        </div>
+      </div>
+
+      <div class="acciones">
+        <button type="submit" class="btn-primario">Generar informe mensual</button>
+        <button type="button" class="btn-secundario" id="btnLimpiarMensual">Limpiar</button>
+      </div>
+
+      <div class="mensaje" id="mensajeMensual"></div>
+    </form>
+
+    <div id="resultadoMensual"></div>
+  </div>
+</section>

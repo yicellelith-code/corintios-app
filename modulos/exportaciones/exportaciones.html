@@ -1,0 +1,57 @@
+<!-- CORINTIOS - Módulo de exportaciones directas -->
+
+<section class="modulo">
+  <h3>📥 Exportar Información</h3>
+  <p class="texto-ayuda">Selecciona qué tipo de informe deseas descargar y en qué formato.</p>
+
+  <div class="tarjeta-respaldo">
+    <h4>Informe por rango de fechas</h4>
+    
+    <div class="campo" style="margin-bottom: 12px;">
+      <label>Empleado (Opcional)</label>
+      <select id="expEmpleado">
+        <option value="">— Todos los empleados —</option>
+      </select>
+    </div>
+
+    <div class="fila-doble">
+      <div class="campo">
+        <label>Fecha inicio</label>
+        <input type="date" id="expFechaInicio">
+      </div>
+      <div class="campo">
+        <label>Fecha fin</label>
+        <input type="date" id="expFechaFin">
+      </div>
+    </div>
+    <div class="acciones">
+      <button class="btn-primario" id="btnExpPdfRango">📄 Descargar PDF</button>
+      <button class="btn-primario" id="btnExpExcelRango" style="background:#27ae60;">📊 Descargar Excel</button>
+    </div>
+  </div>
+
+  <div class="tarjeta-respaldo">
+    <h4>Informe mensual general</h4>
+    <div class="fila-doble">
+      <div class="campo">
+        <label>Mes</label>
+        <select id="expMes">
+          <option value="1">Enero</option><option value="2">Febrero</option>
+          <option value="3">Marzo</option><option value="4">Abril</option>
+          <option value="5">Mayo</option><option value="6">Junio</option>
+          <option value="7">Julio</option><option value="8">Agosto</option>
+          <option value="9">Septiembre</option><option value="10">Octubre</option>
+          <option value="11">Noviembre</option><option value="12">Diciembre</option>
+        </select>
+      </div>
+      <div class="campo">
+        <label>Año</label>
+        <input type="number" id="expAnio" min="2020" max="2100">
+      </div>
+    </div>
+    <div class="acciones">
+      <button class="btn-primario" id="btnExpPdfMensual">📄 Descargar PDF</button>
+      <button class="btn-primario" id="btnExpExcelMensual" style="background:#27ae60;">📊 Descargar Excel</button>
+    </div>
+  </div>
+</section>
