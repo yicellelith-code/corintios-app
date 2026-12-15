@@ -1,9 +1,12 @@
-<!-- CORINTIOS - Módulo empleados: formulario de creación de empleado. -->
+<!-- CORINTIOS - Módulo empleados: formulario de creación/edición de empleado. -->
 
 <section class="modulo">
   <h3>👤 Empleados</h3>
 
   <form id="formEmpleado" class="formulario">
+    <!-- Campo oculto para saber si estamos editando -->
+    <input type="hidden" id="empId">
+
     <div class="campo">
       <label for="empNombre">Nombre completo *</label>
       <input type="text" id="empNombre" required maxlength="80">
@@ -25,7 +28,7 @@
     </div>
 
     <div class="acciones">
-      <button type="submit" class="btn-primario">Guardar empleado</button>
+      <button type="submit" class="btn-primario" id="btnGuardarEmpleado">Guardar empleado</button>
       <button type="button" class="btn-secundario" id="btnLimpiarEmpleado">Limpiar</button>
     </div>
 

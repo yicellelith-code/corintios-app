@@ -1,9 +1,11 @@
-<!-- CORINTIOS - Módulo turnos: registro con cálculo automático de horas. -->
+<!-- CORINTIOS - Módulo turnos: registro y edición con cálculo automático de horas. -->
 
 <section class="modulo">
   <h3>🕒 Registro de turnos</h3>
 
   <form id="formTurno" class="formulario">
+    <input type="hidden" id="turnoId">
+
     <div class="campo">
       <label for="turnoEmpleado">Empleado *</label>
       <select id="turnoEmpleado" required>
@@ -34,7 +36,7 @@
     </div>
 
     <div class="acciones">
-      <button type="submit" class="btn-primario">Guardar turno</button>
+      <button type="submit" class="btn-primario" id="btnGuardarTurno">Guardar turno</button>
       <button type="button" class="btn-secundario" id="btnLimpiarTurno">Limpiar</button>
     </div>
 

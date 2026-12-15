@@ -512,3 +512,19 @@ body {
   border-bottom: 2px solid var(--azul);
   padding-bottom: 10px;
 }
+
+/* ---------- Botón Editar ---------- */
+.btn-editar {
+  background: #eaf1fa;
+  color: var(--azul);
+  border: 1px solid var(--azul);
+  padding: 4px 10px;
+  font-size: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 6px;
+}
+.btn-editar:hover {
+  background: var(--azul);
+  color: #fff;
+}
